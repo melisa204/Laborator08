@@ -100,4 +100,22 @@
 
     </ScrollView>
 
+    <TextView
+        android:id="@+id/quote_text_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="" />
+
+    <Button
+        android:id="@+id/button_quote"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Show Quote" />
+
+    <Button
+        android:id="@+id/show_history_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Show History" />
+
 </LinearLayout>
